@@ -1,4 +1,5 @@
 field,display_name,browse_link,external_link
+true
 title,Play Title,true,
 playwright,Playwright,true,
 date,Date of Show,
